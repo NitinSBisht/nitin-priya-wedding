@@ -96,12 +96,39 @@ function App() {
             <div className="absolute inset-0 floral-pattern opacity-30" />
             <motion.div initial={{ opacity: 0, scale: 1.035 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.1 }} className="relative">
               <div className="relative">
-                <img src="/images/royal-cover-art.webp" alt={t.coverAlt} className="h-[300px] w-full object-cover object-center sm:h-[430px]" />
-                <div className="absolute left-1/2 top-[7.5%] w-[min(88%,640px)] -translate-x-1/2 rounded-[1.35rem] border border-[#c5a15b] bg-[#fff8e8]/95 px-4 py-5 text-center shadow-[0_12px_35px_rgba(72,35,15,.16)] backdrop-blur-[2px] sm:px-9 sm:py-6">
-                  <p className={`text-[9px] font-semibold tracking-[.14em] text-[#805b2b] sm:text-sm ${hindi ? 'font-hindi text-xs sm:text-base' : 'font-display uppercase sm:tracking-[.25em]'}`}>{hindi ? 'शुभ विवाह' : 'The Wedding Celebration Of'}</p>
-                  <p className={`mt-2 whitespace-nowrap leading-[1.12] text-[#68182a] ${hindi ? 'font-hindi text-[clamp(.82rem,3.1vw,2.05rem)] font-bold sm:text-[2rem]' : 'font-script text-[clamp(1.55rem,4.5vw,3.55rem)]'}`}>{hindi ? 'नितिन एवं प्रिया' : 'Nitin & Priya'}</p>
-                  <p className={`mt-3 text-[10px] font-semibold tracking-[.08em] text-[#805b2b] sm:text-base ${hindi ? 'font-hindi' : 'font-display'}`}>{t.dateLabel}</p>
-                </div>
+<img
+  src="/images/royal-cover-art.webp"
+  alt={t.coverAlt}
+  className="block h-auto w-full object-contain"
+/>                
+<div className="absolute left-1/2 top-[16%] z-10 w-[min(68%,520px)] -translate-x-1/2 text-center">
+
+  <p className={`font-semibold text-[#805b2b] drop-shadow-sm ${
+    hindi
+      ? 'font-hindi text-xs sm:text-base'
+      : 'font-display text-[9px] uppercase tracking-[.25em] sm:text-sm'
+  }`}>
+    {hindi ? 'शुभ विवाह' : 'The Wedding Celebration Of'}
+  </p>
+
+  <p className={`mt-2 whitespace-nowrap leading-tight text-[#68182a] drop-shadow-sm ${
+    hindi
+      ? 'font-hindi text-[clamp(1rem,3vw,2rem)] font-bold'
+      : 'font-script text-[clamp(1.3rem,4vw,3.2rem)]'
+  }`}>
+    {hindi ? 'नितिन एवं प्रिया' : 'Nitin & Priya Rawat'}
+  </p>
+
+  <p className={`mt-2 font-semibold text-[#805b2b] drop-shadow-sm ${
+    hindi
+      ? 'font-hindi text-[10px] sm:text-sm'
+      : 'font-display text-[10px] sm:text-sm'
+  }`}>
+    {t.dateLabel}
+  </p>
+
+</div>
+
               </div>
             </motion.div>
 

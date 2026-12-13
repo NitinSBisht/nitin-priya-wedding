@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: #fbf5e9; }
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  background:
+    radial-gradient(ellipse at 50% 10%, rgba(255,255,255,.72), transparent 55%),
+    #fbf5e9;
+}
+button, a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #741b2b; color: #fff8e9; }
+
+.floral-pattern {
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(184,138,59,.18) 0 1px, transparent 2px),
+    radial-gradient(circle at 80% 70%, rgba(116,27,43,.12) 0 1px, transparent 2px),
+    radial-gradient(circle at 35% 82%, rgba(184,138,59,.12) 0 1px, transparent 2px);
+  background-size: 22px 22px, 31px 31px, 43px 43px;
+}
+.royal-frame {
+  box-shadow: 0 22px 70px rgba(75,16,27,.16), inset 0 0 0 7px rgba(184,138,59,.13);
+}
+.event-card {
+  position: relative;
+  box-shadow: 0 12px 35px rgba(87,29,28,.11), inset 0 0 0 1px rgba(184,138,59,.08);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 50px rgba(87,29,28,.17), inset 0 0 0 1px rgba(184,138,59,.12);
+}
+.event-art::after {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(255,239,196,.72);
+  border-radius: 1rem;
+  pointer-events: none;
+}
+.countdown-panel { background: rgba(255,250,240,.07); }
+.ornament { line-height: 1; }
+.map-button { text-decoration: none; }
+@media (max-width: 1279px) {
+  .event-card { min-height: 660px; }
+}
+@media (max-width: 767px) {
+  .event-card { min-height: 0; }
+  .event-art { height: 205px; }
+  .event-card .event-details { min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+.font-hindi {
+  font-family: 'Noto Serif Devanagari', 'Noto Sans Devanagari', serif;
+  letter-spacing: 0 !important;
+  line-height: 1.65;
+}
